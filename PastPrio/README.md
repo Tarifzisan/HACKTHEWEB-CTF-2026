@@ -4,7 +4,6 @@
 **Category:** Web  
 **Difficulty:** Medium  
 **Vulnerability:** DOM-Based XSS / CSP Report-Only Abuse  
-**Target:** https://d681e3c2-8469-pastprio-a8680.mystery-challenges.webverselabs-pro.com/  
 **Flag:** `WEBVERSE{c8bffdfe1a92e077d40dc5820494c510}`
 
 ## 1. Overview
