@@ -3,7 +3,6 @@
 
 **Category:** Web  
 **Difficulty:** Medium  
-**Target:** https://9aae23d0-8469-insideout-37fbe.mystery-challenges.webverselabs-pro.com/  
 **Flag:** `WEBVERSE{3126d59ef5253a1b7b492fb180daf314}`
 
 ## 1. Overview
